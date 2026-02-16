@@ -96,6 +96,7 @@ Create `frontend/.env`:
 ```env
 VITE_API_URL=http://localhost:5000/api
 VITE_RAZORPAY_KEY_ID=your_razorpay_key
+VITE_GOOGLE_MAPS_API_KEY=your_google_maps_api_key
 ```
 
 **5. Seed the database with sample data**

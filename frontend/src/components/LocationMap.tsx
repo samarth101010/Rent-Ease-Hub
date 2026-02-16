@@ -10,7 +10,8 @@ interface LocationMapProps {
 
 const LocationMap = ({ location, title }: LocationMapProps) => {
   // Generate Google Maps embed URL
-  const mapEmbedUrl = `https://www.google.com/maps/embed/v1/place?key=AIzaSyBFw0Qbyq9zTFTd-tUY6dZWTgaQzuU17R8&q=${encodeURIComponent(location)}&zoom=15`;
+  const googleMapsApiKey = import.meta.env.VITE_GOOGLE_MAPS_API_KEY || '';
+  const mapEmbedUrl = `https://www.google.com/maps/embed/v1/place?key=${googleMapsApiKey}&q=${encodeURIComponent(location)}&zoom=15`;
   
   // Generate Google Maps link for opening in new tab
   const mapLinkUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(location)}`;
