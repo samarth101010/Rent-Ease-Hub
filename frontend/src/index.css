@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 33% 98%;
+    --foreground: 220 20% 14%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 20% 14%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 20% 14%;
+
+    --primary: 174 62% 34%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 36 100% 50%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 220 14% 96%;
+    --muted-foreground: 220 10% 46%;
+
+    --accent: 174 40% 94%;
+    --accent-foreground: 174 62% 24%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 14% 90%;
+    --input: 220 14% 90%;
+    --ring: 174 62% 34%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+
+    --success: 152 60% 40%;
+    --success-foreground: 0 0% 100%;
+
+    --gradient-hero: linear-gradient(135deg, hsl(174 62% 34%), hsl(174 62% 24%));
+    --gradient-warm: linear-gradient(135deg, hsl(36 100% 50%), hsl(24 100% 55%));
+    --shadow-card: 0 1px 3px hsl(220 20% 14% / 0.06), 0 6px 16px hsl(220 20% 14% / 0.06);
+    --shadow-card-hover: 0 2px 8px hsl(220 20% 14% / 0.08), 0 12px 32px hsl(220 20% 14% / 0.1);
+    --shadow-elevated: 0 4px 12px hsl(220 20% 14% / 0.08), 0 20px 48px hsl(220 20% 14% / 0.12);
+  }
+
+  .dark {
+    --background: 220 20% 8%;
+    --foreground: 40 20% 96%;
+    --card: 220 20% 12%;
+    --card-foreground: 40 20% 96%;
+    --popover: 220 20% 12%;
+    --popover-foreground: 40 20% 96%;
+    --primary: 174 62% 44%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 36 100% 50%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 220 14% 18%;
+    --muted-foreground: 220 10% 60%;
+    --accent: 174 40% 16%;
+    --accent-foreground: 174 62% 60%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 220 14% 20%;
+    --input: 220 14% 20%;
+    --ring: 174 62% 44%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+}
